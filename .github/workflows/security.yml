@@ -64,7 +64,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run gitleaks
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           # gitleaks-action exits non-zero on findings, which fails the
           # workflow. SARIF upload (next step) lands findings in the
